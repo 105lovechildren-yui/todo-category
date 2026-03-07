@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\TodoController;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -13,6 +14,17 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
-Route::get('/', function () {
-    return view('welcome');
-});
+Route::get('/', [TodoController::class, 'index'])->name('todo.index');
+Route::post('/todos', [TodoController::class, 'store'])->name('todo.store');
+// Todo関連
+Route::get('/todos/search', [TodoController::class, 'search'])->name('todo.search');
+Route::patch('/todos/{todo}', [TodoController::class, 'update'])->name('todo.update');
+Route::delete('/todos/{todo}', [TodoController::class, 'destroy'])->name('todo.destroy');
+
+// カテゴリ関連
+use App\Http\Controllers\CategoryController;
+
+Route::get('/categories', [CategoryController::class, 'index'])->name('category.index');
+Route::post('/categories', [CategoryController::class, 'store'])->name('category.store');
+Route::patch('/categories/{category}', [CategoryController::class, 'update'])->name('category.update');
+Route::delete('/categories/{category}', [CategoryController::class, 'destroy'])->name('category.destroy');

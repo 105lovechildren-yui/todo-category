@@ -1,0 +1,169 @@
+.todo-page {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 0 8px;
+}
+
+.todo-page__alert {
+    margin-bottom: 20px;
+    padding: 10px 14px;
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+}
+
+.todo-page__alert--success {
+    border: 1px solid #d7efb1;
+    background-color: #eff8d8;
+    color: #1f5f2b;
+}
+
+.todo-page__alert--error {
+    border: 1px solid #fecaca;
+    background-color: #fef2f2;
+    color: #dc2626;
+}
+
+.todo-page__create-title {
+    max-width: 980px;
+    margin: 80px auto 12px;
+    font-size: 24px;
+}
+
+.todo-page__search-title {
+    max-width: 980px;
+    margin: 0 auto 12px;
+    font-size: 24px;
+}
+
+.todo-page__create-form {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 12px;
+    margin: 8px 0 36px;
+    max-width: 980px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.todo-page__input {
+    flex: 1;
+    width: auto;
+    height: 40px;
+    padding: 0 12px;
+    border: 1px solid #d1d5db;
+    font-size: 18px;
+}
+
+.todo-page__category-select {
+    width: 180px;
+    min-width: 180px;
+    height: 40px;
+    padding: 0 12px;
+    border: 1px solid #d1d5db;
+    font-size: 18px;
+    background-color: #fff;
+}
+
+.todo-page__create-button {
+    width: 135px;
+    min-width: 135px;
+    height: 40px;
+    border: 1px solid #000;
+    background-color: #000;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.todo-page__search-button {
+    width: 135px;
+    min-width: 135px;
+    height: 40px;
+    border: 1px solid #000;
+    background-color: #000;
+    color: #fff;
+    font-size: 18px;
+}
+
+.todo-page__title {
+    max-width: 980px;
+    margin: 0 auto 12px;
+    font-size: 24px;
+}
+
+.todo-table {
+    width: 100%;
+    max-width: 980px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.todo-table__head-cell {
+    padding: 0 0 12px;
+    text-align: left;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.todo-table__head-cell--todo,
+.todo-table__head-cell--category,
+.todo-table__cell--input,
+.todo-table__cell--category {
+    width: calc((100% - 270px) / 2);
+}
+
+.todo-table__cell {
+    vertical-align: middle;
+    padding: 12px 0;
+    border-bottom: 1px solid #d9d9d9;
+}
+
+.todo-table__cell--category {
+    padding: 12px;
+}
+
+.todo-table__cell--action {
+    width: 135px;
+    padding-left: 8px;
+    text-align: right;
+}
+
+.todo-table__edit-input {
+    width: 100%;
+    height: 40px;
+    padding: 0 12px;
+    border: none;
+    font-size: 18px;
+}
+
+.todo-table__edit-input:focus {
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+
+.todo-table__update-button,
+.todo-table__delete-button {
+    width: 135px;
+    min-width: 135px;
+    height: 40px;
+    border: 1px solid;
+    color: #fff;
+    white-space: nowrap;
+    font-size: 18px;
+}
+
+.todo-table__update-button {
+    border-color: #2563eb;
+    background-color: #2563eb;
+}
+
+.todo-table__delete-button {
+    border-color: #dc2626;
+    background-color: #dc2626;
+}

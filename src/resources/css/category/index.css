@@ -1,0 +1,9 @@
+.category-page {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 0 8px;
+}
+
+.category-page__create-form {
+    margin-top: 80px;
+}
