@@ -3,3 +3,4 @@ vendor/
 node_modules/
 .env
 .bash_history
+src/.composer/
