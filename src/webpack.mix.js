@@ -15,3 +15,9 @@ mix.js('resources/js/app.js', 'public/js')
     .postCss('resources/css/main.css', 'public/css', [
         //
     ]);
+mix.postCss('resources/css/auth/login.css', 'public/css/auth', [
+    //
+]);
+mix.postCss('resources/css/auth/register.css', 'public/css/auth', [
+    //
+]);

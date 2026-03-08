@@ -1,0 +1,9 @@
+{
+  "intelephense.environment.includePaths": [
+    "src/vendor"
+  ],
+  "intelephense.files.exclude": [
+    "**/docker/mysql/data/**",
+    "**/src.bak.*/**"
+  ]
+}

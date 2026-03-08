@@ -62,3 +62,15 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+## Project Naming Conventions
+
+This project uses the following minimal naming conventions for Blade views and route names:
+
+- Use the same term across file path, `view()` name, and route name.
+    - Example: `resources/views/category/create.blade.php` ↔ `view('category.create')` ↔ `route('category.create')`
+- If one screen handles both list and create, unify naming to one action and keep it consistent.
+    - Current convention for category page: `category.create`
+- If list and create are separated in the future, use REST-style names.
+    - List: `*.index`
+    - Create form: `*.create`
